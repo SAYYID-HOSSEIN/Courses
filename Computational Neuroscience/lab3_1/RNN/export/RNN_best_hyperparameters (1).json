@@ -1,0 +1,1 @@
+{"activation": "relu", "layer_1": 201, "learning_rate": 0.001, "tuner/epochs": 50, "tuner/initial_epoch": 17, "tuner/bracket": 1, "tuner/round": 1, "tuner/trial_id": "0077"}

@@ -1,0 +1,12 @@
+# Python and Jupyter generated files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db

@@ -1,0 +1,119 @@
+Results summary
+Results in ./untitled_project
+Showing 10 best trials
+Objective(name="val_loss", direction="min")
+
+Trial 0065 summary
+Hyperparameters:
+activation: tanh
+layer_1: 401
+learning_rate: 0.01
+tuner/epochs: 50
+tuner/initial_epoch: 0
+tuner/bracket: 0
+tuner/round: 0
+Score: 0.007697552442550659
+
+Trial 0061 summary
+Hyperparameters:
+activation: relu
+layer_1: 901
+learning_rate: 0.01
+tuner/epochs: 50
+tuner/initial_epoch: 17
+tuner/bracket: 1
+tuner/round: 1
+tuner/trial_id: 0058
+Score: 0.007749584037810564
+
+Trial 0051 summary
+Hyperparameters:
+activation: tanh
+layer_1: 651
+learning_rate: 0.01
+tuner/epochs: 17
+tuner/initial_epoch: 6
+tuner/bracket: 2
+tuner/round: 1
+tuner/trial_id: 0047
+Score: 0.007803166750818491
+
+Trial 0050 summary
+Hyperparameters:
+activation: relu
+layer_1: 551
+learning_rate: 0.01
+tuner/epochs: 17
+tuner/initial_epoch: 6
+tuner/bracket: 2
+tuner/round: 1
+tuner/trial_id: 0040
+Score: 0.00786673929542303
+
+Trial 0052 summary
+Hyperparameters:
+activation: relu
+layer_1: 601
+learning_rate: 0.01
+tuner/epochs: 17
+tuner/initial_epoch: 6
+tuner/bracket: 2
+tuner/round: 1
+tuner/trial_id: 0044
+Score: 0.00789815466850996
+
+Trial 0058 summary
+Hyperparameters:
+activation: relu
+layer_1: 901
+learning_rate: 0.01
+tuner/epochs: 17
+tuner/initial_epoch: 0
+tuner/bracket: 1
+tuner/round: 0
+Score: 0.007921804673969746
+
+Trial 0034 summary
+Hyperparameters:
+activation: relu
+layer_1: 951
+learning_rate: 0.01
+tuner/epochs: 6
+tuner/initial_epoch: 2
+tuner/bracket: 3
+tuner/round: 1
+tuner/trial_id: 0018
+Score: 0.008079740218818188
+
+Trial 0057 summary
+Hyperparameters:
+activation: relu
+layer_1: 601
+learning_rate: 0.001
+tuner/epochs: 17
+tuner/initial_epoch: 0
+tuner/bracket: 1
+tuner/round: 0
+Score: 0.008101871237158775
+
+Trial 0040 summary
+Hyperparameters:
+activation: relu
+layer_1: 551
+learning_rate: 0.01
+tuner/epochs: 6
+tuner/initial_epoch: 0
+tuner/bracket: 2
+tuner/round: 0
+Score: 0.008226586505770683
+
+Trial 0047 summary
+Hyperparameters:
+activation: tanh
+layer_1: 651
+learning_rate: 0.01
+tuner/epochs: 6
+tuner/initial_epoch: 0
+tuner/bracket: 2
+tuner/round: 0
+Score: 0.008259225636720657
